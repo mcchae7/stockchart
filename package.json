@@ -1,0 +1,20 @@
+{
+  "name": "stockchart",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && source .venv/bin/activate && uvicorn main:app --reload --port 8001",
+    "dev:client": "cd client && npm run dev -- --port 5174"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.563.0",
+    "tailwind-merge": "^3.4.0"
+  }
+}
